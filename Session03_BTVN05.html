@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Session03_BTVN05</title>
+    </head>
+    <body>
+        <form>
+            <p><label>Họ và tên:</label>
+                <input type="text" name="fullname">
+            </p>
+            <p><label>Ngày sinh:</label>
+                <input type="date" name="birthdate">
+            </p>
+            <p><label>Giới tính:</label>
+                <input type="radio" name="gender" value="male">Nam
+                <input type="radio" name="gender" value="female">Nữ
+            </p>
+            <p><label>Số điện thoại:</label>
+                <input type="number" name="phone_number">
+            </p>
+            <p><label>Email:</label>
+                <input type="email" name="email">
+            </p>
+            <p><label>Địa chỉ:</label>
+                <textarea name="address" rows="2" cols="20"></textarea>
+            </p>
+            <p><label>Vai trò trong nhóm:</label>
+                <select name="role">
+                    <option value="member">Thành viên</option>
+                    <option value="leader">Trưởng nhóm</option>
+                </select>
+            </p>
+            <p><label>Sở thích</label>
+                <input type="text" name="hobbies">
+            </p>
+            <p><label>Kỹ năng:</label>
+                <textarea name="skills" rows="2" cols="20"></textarea>
+            </p>
+            <p><label>Thời gian rảnh:</label>
+                <input type="checkbox" name="freetime" value="morning">Sáng
+                <input type="checkbox" name="freetime" value="afternoon">Chiều
+                <input type="checkbox" name="freetime" value="evening">Tối
+            </p>
+            <p><label>Lý do tham gia nhóm:</label>
+                <textarea name="reason" rows="2" cols="20"></textarea>
+            </p>
+            <p><label>Màu yêu thích:</label>
+                <input type="color" name="favorite_color">
+            </p>
+            <p><label>Đăng ký nhận bản tin:</label>
+                <input type="checkbox" name="newsletter" value="yes">Có
+            </p>
+            <p><label>Nhận thông báo qua email:</label>
+                <input type="radio" name="email_notifications" value="email">Email
+                <input type="radio" name="email_notifications" value="sms">SMS
+            </p>
+            <button type="submit">Đăng ký thành viên</button>
+        </form>
+    </body>
+</html>

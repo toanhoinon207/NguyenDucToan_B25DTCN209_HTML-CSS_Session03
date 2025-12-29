@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Session03_BTVN01</title>
+    </head>
+    <body>
+        <h1>Form Đặt Lịch Tư Vấn Học Tập</h1>
+        <form>
+            <p><label>Họ và tên:</label>
+                <input type="text" name="fullname">
+            </p>
+            <p><label>Chọn ngày giờ:</label>
+                <input type="datetime-local" name="datetime">
+            </p>
+            <p><label>Loại dịch vụ:</label>
+                <select name="service">
+                    <option value="tuvanhoctap">Tư vấn học tập</option>
+                    <option value="huongnghiep">Hướng nghiệp</option>
+                </select>
+            </p>
+            <p><label>Ghi chú:</label>
+                <textarea name="notes" rows="4" cols="50"></textarea>
+            </p>
+            <button type="submit">Đặt lịch</button>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Session03_BTVN03</title>
+    </head>
+    <body>
+        <form>
+            <p><label>Họ và tên:</label>
+                <input type="text" name="fullname">
+            </p>
+            <p><label>Email:</label>
+                <input type="email" name="email">
+            </p>
+            <p><label>Ngày sinh:</label>
+                <input type="date" name="birthdate">
+            </p>
+            <p><label>Giới tính:</label>
+                <input type="radio" name="gender" value="male">Nam
+                <input type="radio" name="gender" value="female">Nữ
+            </p>
+            <p><label>Số điện thoại:</label>
+                <input type="tel" name="phone">
+            </p>
+            <p><label>Chuyên ngành:</label>
+                <input type="text" name="major">
+            </p>
+            <p><label>Năm nhập học:</label>
+                <input type="number" name="admission_year">
+            </p>
+            <p><label>Điểm GPA:</label>
+                <input type="number" name="gpa">
+            </p>
+            <p><label>Địa chỉ:</label>
+                <textarea name="address" rows="2" cols="20"></textarea>
+            </p>
+            <p><label>Lớp học:</label>
+                <select name="class">
+                    <option value="class1">Lớp 1</option>
+                    <option value="class2">Lớp 2</option>
+                    <option value="class3">Lớp 3</option>
+                </select>
+            </p>
+            <p><label>Ngày đăng ký học:</label>
+                <input type="datetime-local" name="registration_date">
+            </p>
+            <button type="submit">Gửi thông tin</button>
+        </form>
+    </body>
+</html>

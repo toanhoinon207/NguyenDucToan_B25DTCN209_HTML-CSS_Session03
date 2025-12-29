@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Session03_BTTH</title>
+    </head>
+    <body>
+        <h1>Đăng ký sinh viên mới</h1>
+        <form>
+            <p><label>Họ và tên</label>
+                <input type="text" name="fullname" value="Nguyễn Văn A">
+            </p>
+            <p><label>Ngày sinh đầy đủ</label>
+                <input type="date" name="birthdate" value="2005-03-15">
+            </p>
+            <p><label>Tháng và năm nhập học</label>
+                <input type="month" name="enrollment_month" value="2023-09">
+            </p>
+            <p><label>Thời gian học</label>
+                <input type="time" name="study_time" value="08:00">
+            </p>
+            <p><label>Giới tính</label>
+                <input type="radio" name="gender" value="male">Nam
+                <input type="radio" name="gender" value="female">Nữ
+                <input type="radio" name="gender" value="other">Khác
+            </p>
+             <p><label>Email:</label>
+                <input type="email" name="email" value="sinhvien@university.edu.vn">
+            </p>
+            <p><label>Mật khẩu</label>
+                <input type="password" name="password" value="Doanhnghiep">
+            </p>
+            <p><label>Mục tiêu học tập</label>
+                <textarea name="study_goal" rows="5" cols="25">Muốn trở thành lập trình viên giỏi và đóng góp cho xã hội</textarea>
+            </p>
+            <p><label>Cơ sở</label>
+                <select name="campus">
+                    <option value="hanoi">Hà Nội</option>
+                    <option value="hochiminh">TP Hồ Chí Minh</option>
+                    <option value="danang">Đà Nẵng</option>
+                </select>
+            </p>
+            <p><label>Ảnh thẻ sinh viên</label>
+                <input type="file" name="student_photo">
+            </p>
+            <p><label>Môn học yêu thích</label>
+                <input type="checkbox" name="favorite_subjects" value="math">Toán học
+                <input type="checkbox" name="favorite_subjects" value="programming">Lập trình
+                <input type="checkbox" name="favorite_subjects" value="english">Tiếng Anh
+                <input type="checkbox" name="favorite_subjects" value="physics">Vật lý
+            </p>
+            <p><label>Tiến độ học tập</label>
+                <input type="range" name="study_progress" min="0" max="100" value="60">
+            </p>
+            <p><label>Năm học thứ</label>
+                <input type="number" name="academic_year" value="2">
+            </p>
+            <p><label>Tìm kiếm khóa học</label>
+                <input type="text" name="course_search" value="Khoa học máy tính">
+            </p>
+            <p><label>Màu sắc yêu thích</label>
+                <input type="color" name="favorite_color">
+            </p>
+            <button type="reset">Hủy</button>
+            <button type="reset">Làm mới</button>
+            <button type="submit">Gửi</button>
+        </form>
+    </body>
+</html>

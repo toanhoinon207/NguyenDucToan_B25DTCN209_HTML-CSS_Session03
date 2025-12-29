@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Session03_BTVN02</title>
+    </head>
+    <body>
+        <h1>Form Đặt Mua Tài Liệu Lập Trình</h1>
+        <form>
+            <p><label>Chọn tài liệu:</label>
+                <select name="document">
+                    <option value="html&css">Tài liệu môn HTML&CSS</option>
+                    <option value="JS">Tài liệu môn JavaScript</option>
+                </select>
+            </p>
+            <p><label>Số lượng:</label>
+                <input type="number" name="quantity" min="1" value="1">
+            </p>
+            <p><label>Ghi chú:</label>
+                <textarea name="note" rows="5" cols="25"></textarea>
+            </p>
+            <p><label>Địa chỉ giao hàng:</label>
+                <textarea name="address" rows="5" cols="25"></textarea>
+            </p>
+            <button type="submit">Đặt mua</button>
+        </form>
+    </body>
+</html>
